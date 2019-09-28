@@ -1,5 +1,5 @@
 ## Team Name
-* Builder Turret, Codename Eye-o-T
+* Pi in the Face: Builder Turret, Codename Eye-o-T
 ## Headline
 * Fully automated Foam Turret that can identify and target a player with an easy to use companion app
 ## Tweet-sized Description
